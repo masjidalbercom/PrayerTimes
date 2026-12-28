@@ -100,7 +100,7 @@ function renderPrayer(p) {
 async function loadPrayerFor(dateObj) {
   const targetDate = toYYYYMMDD(dateObj);
 
-  const res = await fetch("./Json/CompleteTimes26.json");
+  const res = await fetch("./Json/CompleteTimes27.json");
   if (!res.ok) throw new Error("Cannot load JSON file");
 
   const all = await res.json();
