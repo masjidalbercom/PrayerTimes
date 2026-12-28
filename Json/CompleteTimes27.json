@@ -1,10 +1,10 @@
 [
-	{
+	 {
         "Date": "2026-12-27",
         "Day": "Sunday",
-        "Hijri": "17/07/1448 (Raj)",
+        "Hijri": "18/07/1448 (Raj)",
         "FajrAthan": "6:27 AM",
-        "FajrIqama": "7:15 AM",
+        "FajrIqama": "6:46 AM",
         "Sunrise": "7:57 AM",
         "DuhrAthan": "12:33 PM",
         "DuhrIqama": "1:00 PM",
@@ -19,9 +19,9 @@
     {
         "Date": "2026-12-28",
         "Day": "Monday",
-        "Hijri": "18/07/1448 (Raj)",
+        "Hijri": "19/07/1448 (Raj)",
         "FajrAthan": "6:28 AM",
-        "FajrIqama": "7:15 AM",
+        "FajrIqama": "6:45 AM",
         "Sunrise": "7:57 AM",
         "DuhrAthan": "12:34 PM",
         "DuhrIqama": "1:00 PM",
@@ -36,9 +36,9 @@
     {
         "Date": "2026-12-29",
         "Day": "Tuesday",
-        "Hijri": "19/07/1448 (Raj)",
+        "Hijri": "20/07/1448 (Raj)",
         "FajrAthan": "6:28 AM",
-        "FajrIqama": "7:15 AM",
+        "FajrIqama": "6:45 AM",
         "Sunrise": "7:58 AM",
         "DuhrAthan": "12:34 PM",
         "DuhrIqama": "1:00 PM",
@@ -53,9 +53,9 @@
     {
         "Date": "2026-12-30",
         "Day": "Wednesday",
-        "Hijri": "20/07/1448 (Raj)",
+        "Hijri": "21/07/1448 (Raj)",
         "FajrAthan": "6:28 AM",
-        "FajrIqama": "7:15 AM",
+        "FajrIqama": "6:45 AM",
         "Sunrise": "7:58 AM",
         "DuhrAthan": "12:35 PM",
         "DuhrIqama": "1:00 PM",
@@ -70,9 +70,9 @@
     {
         "Date": "2026-12-31",
         "Day": "Thursday",
-        "Hijri": "21/07/1448 (Raj)",
+        "Hijri": "22/07/1448 (Raj)",
         "FajrAthan": "6:28 AM",
-        "FajrIqama": "7:15 AM",
+        "FajrIqama": "6:45 AM",
         "Sunrise": "7:58 AM",
         "DuhrAthan": "12:35 PM",
         "DuhrIqama": "1:00 PM",
